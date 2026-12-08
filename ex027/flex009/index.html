@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box</title>
+    <style>
+        div.conteiner {
+            background-color: #f0f0f0;
+            display: flex;
+            flex-flow: row wrap;
+        }
+
+        div.item {
+            background-color: #4CAF50;
+            border: 1px solid black;
+            text-align: center;
+            flex-basis: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item maior que os demais</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item mais maior que os demais</div>
+        <div class="item">Item mais mais maior que os demais</div>
+    </div>
+</body>
+</html>
